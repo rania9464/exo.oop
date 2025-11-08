@@ -1,0 +1,22 @@
+class Rectangle {
+public:
+    float longueur;
+    float largeur;
+
+    float surface() {
+        return longueur * largeur;
+    }
+
+    void afficherSurface() {
+        ShowMessage("Surface : " + FloatToStr(surface()));
+    }
+};
+void __fastcall TForm1::btnAfficherClick(TObject *Sender)
+{
+    Rectangle *r1 = new Rectangle;
+    r1->longueur = 5;
+    r1->largeur = 3;
+    r1->afficherSurface();
+
+    delete r1;
+}

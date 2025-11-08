@@ -1,0 +1,21 @@
+#include <vcl.h>
+#pragma hdrstop
+#include "Unit1.h"
+#include <System.SysUtils.hpp>
+
+class Etudiant {
+public:
+    String nom;
+    float note;
+
+    void afficher() {
+        ShowMessage("Nom : " + nom + "\nNote : " + FloatToStr(note));
+    }
+};
+void __fastcall TForm1::btnAfficherClick(TObject *Sender)
+{
+    Etudiant e1;
+    e1.nom = "Ali";
+    e1.note = 15;
+    e1.afficher();
+}

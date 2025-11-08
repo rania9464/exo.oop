@@ -1,0 +1,30 @@
+class CompteBancaire {
+private:
+    String titulaire;
+    float solde;
+
+public:
+    CompteBancaire(String t, float s) {
+        titulaire = t;
+        solde = s;
+    }
+
+    void deposer(float montant) {
+        solde += montant;
+    }
+
+    void retirer(float montant) {
+        solde -= montant;
+    }
+
+    void afficherSolde() {
+        ShowMessage("Titulaire : " + titulaire + "\nSolde actuel : " + FloatToStr(solde));
+    }
+};
+void __fastcall TForm1::btnAfficherClick(TObject *Sender)
+{
+    CompteBancaire c1("Ahmed", 1000);
+    c1.deposer(200);
+    c1.retirer(50);
+    c1.afficherSolde();
+}
